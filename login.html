@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Kembali ke Gema</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#040507;color:#eefff3;font:16px/1.5 system-ui,sans-serif;text-align:center;padding:24px}
+h1{font-size:26px;margin:0 0 6px;text-shadow:0 0 18px rgba(125,255,90,.6)}
+p{color:#8fa198;margin:0}
+a{display:inline-block;margin-top:20px;padding:14px 24px;border-radius:999px;background:#7dff5a;color:#031006;font-weight:700;text-decoration:none;box-shadow:0 0 24px rgba(125,255,90,.5)}
+</style>
+</head>
+<body>
+<div>
+  <h1>Hampir selesai</h1>
+  <p>Membuka aplikasi Gema untuk menyelesaikan login Spotify…</p>
+  <a id="go" href="#">Buka Gema</a>
+</div>
+<script>
+// Hanya meneruskan hasil login ke aplikasi Gema di HP ini. Kode ini tidak berguna tanpa kunci rahasia yang tersimpan di dalam Gema.
+var q = location.search.slice(1);
+if (/^[A-Za-z0-9_\-.~%=&+]+$/.test(q)) {
+  var u = 'intent://callback?' + q + '#Intent;scheme=gema;package=id.gema.musik;end';
+  document.getElementById('go').href = u;
+  history.replaceState(null, '', location.pathname);
+  location.replace(u);
+} else {
+  document.querySelector('p').textContent = 'Tidak ada data login. Tutup halaman ini dan coba lagi dari aplikasi Gema.';
+  document.getElementById('go').style.display = 'none';
+}
+</script>
+</body>
+</html>
