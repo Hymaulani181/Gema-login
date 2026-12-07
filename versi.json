@@ -1,12 +1,16 @@
 {
   "versi": "3.0.0",
   "build": 43,
-  "link": "GANTI_DENGAN_LINK_GOOGLE_DRIVE_APK",
+  "link": "https://drive.google.com/file/d/1VfaYrEAYy_1Cy-wYIMw2opn7rCYF6Rhq/view?usp=drivesdk",
   "catatan": [
     "Gaya pemutar: piringan hitam, kaset, sampul penuh, minimal, lirik di depan",
     "Pilih ikon aplikasi, gaya beranda, posisi menu, mode AMOLED",
     "Bagikan langsung ke Status WA, Story IG & TikTok + caption otomatis",
     "Rekap Tahunan, QR playlist, widget Gema Lirik",
-    "Cadangkan & pulihkan, edit info lagu, volume rata otomatis"
+    "Cadangkan & pulihkan, edit info lagu, volume rata otomatis", 
+    "Pemutar tidak ikut bergeser saat diusap ke samping", 
+    "Cek update menampilkan versi dengan lebih jelas",
+    "Menu mengambang langsung menutup setelah dipilih",
+    "Tampilan beranda lebih rapi dan tidak bertumpuk"
   ]
 }
