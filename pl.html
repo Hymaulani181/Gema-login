@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Playlist Gema</title>
+<title>Playlist Vibra</title>
 <style>
 body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff8a4c,#ff4d6d 50%,#7b2ff7);font:16px/1.5 system-ui,sans-serif;color:#1b1b22}
 .c{background:#fff;border-radius:28px;padding:28px 24px;margin:20px;max-width:420px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.25);text-align:center}
@@ -17,11 +17,11 @@ a.b{display:block;padding:14px;border-radius:16px;background:#ff4d6d;color:#fff;
 <body>
 <div class="c">
   <svg class="logo" viewBox="0 0 108 108" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A4C"/><stop offset=".5" stop-color="#FF4D6D"/><stop offset="1" stop-color="#7B2FF7"/></linearGradient></defs><rect width="108" height="108" rx="30" fill="url(#g)"/><g fill="#fff"><rect x="34" y="46" width="8" height="16" rx="4"/><rect x="46" y="34" width="8" height="40" rx="4"/><rect x="58" y="40" width="8" height="28" rx="4"/><rect x="70" y="44" width="8" height="20" rx="4"/></g></svg>
-  <h1 id="t">Playlist Gema</h1>
-  <p class="s" id="s">Dibagikan dari aplikasi Gema</p>
+  <h1 id="t">Playlist Vibra</h1>
+  <p class="s" id="s">Dibagikan dari aplikasi Vibra</p>
   <ol id="l"></ol>
-  <a class="b" id="go" href="#">Buka di Gema</a>
-  <p class="n">Belum punya Gema? Minta link download ke yang membagikan playlist ini.</p>
+  <a class="b" id="go" href="#">Buka di Vibra</a>
+  <p class="n">Belum punya Vibra? Minta link download ke yang membagikan playlist ini.</p>
 </div>
 <script>
 (async function () {
@@ -34,7 +34,7 @@ a.b{display:block;padding:14px;border-radius:16px;background:#ff4d6d;color:#fff;
     var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
     var ds = new DecompressionStream('deflate-raw'), w = ds.writable.getWriter(); w.write(u); w.close();
     var j = JSON.parse(await new Response(ds.readable).text());
-    document.getElementById('t').textContent = j.n || 'Playlist Gema';
+    document.getElementById('t').textContent = j.n || 'Playlist Vibra';
     document.getElementById('s').textContent = (j.t || []).length + ' lagu';
     var ol = document.getElementById('l');
     (j.t || []).forEach(function (x) { var li = document.createElement('li'); li.textContent = x[0] + ' '; var sp = document.createElement('span'); sp.textContent = '– ' + (x[1] || ''); li.appendChild(sp); ol.appendChild(li); });
