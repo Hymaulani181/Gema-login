@@ -10,16 +10,15 @@
     "Tidak ada lagi kedipan saat membuka pemutar"
   ],
   "beta": {
-    "versi": "0.31.0-beta",
-    "build": 31,
-    "link": "https://raw.githubusercontent.com/hymaulani181/Gema-login/beta-apk/VibraBeta-0.31.0-beta.apk",
+    "versi": "0.32.0-beta",
+    "build": 32,
+    "link": "https://raw.githubusercontent.com/hymaulani181/Gema-login/beta-apk/VibraBeta-0.32.0-beta.apk",
     "catatan": [
-      "Poster lagu: kartu digeser langsung tanpa tersendat",
-      "YouTube Music: masuk dengan Google, playlist saya dan lagu disukai",
-      "Video YouTube tidak lagi hitam",
-      "Beranda: Dari Spotify, Dari YouTube Music, dan Lagi viral di Indonesia",
-      "Halaman Lagu viral dengan cuplikan 30 detik",
-      "Menu Tentang di Lainnya dengan QR traktir"
+      "Kartu lirik: pilih baris, gaya, huruf, warna",
+      "Kartu Sedang diputar",
+      "Bagikan langsung ke Status WA, Story IG, TikTok dengan caption otomatis",
+      "Widget layar utama Vibra Kaca dan Vibra Lirik",
+      "Edit info: simpan salinan MP3 dengan info baru"
     ]
   }
 }
