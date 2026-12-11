@@ -10,14 +10,15 @@
     "Tidak ada lagi kedipan saat membuka pemutar"
   ],
   "beta": {
-    "versi": "0.29.0-beta",
-    "build": 29,
-    "link": "https://raw.githubusercontent.com/hymaulani181/Gema-login/beta-apk/VibraBeta-0.29.0-beta.apk",
+    "versi": "0.30.0-beta",
+    "build": 30,
+    "link": "https://raw.githubusercontent.com/hymaulani181/Gema-login/beta-apk/VibraBeta-0.30.0-beta.apk",
     "catatan": [
-      "Video lirik lebih jernih dan tidak berkedip",
-      "Sinkron kata otomatis dari suara penyanyi",
-      "Tombol Samakan dengan AI di alat Sinkron",
-      "Waktu per kata ikut tersimpan di cadangan"
+      "Poster lagu: geser kartu lebih ringan dan mulus",
+      "Gaya aplikasi: pilih ikon aplikasi (8 pilihan)",
+      "Animasi pembuka: gelombang, denyut, putar, atau tanpa animasi",
+      "Gaya beranda: kartu besar, daftar ringkas, grid sampul, rak album",
+      "Posisi menu: bawah, tombol mengambang, atau menu samping"
     ]
   }
 }
