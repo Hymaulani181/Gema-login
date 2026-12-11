@@ -10,12 +10,12 @@
     "Tidak ada lagi kedipan saat membuka pemutar"
   ],
   "beta": {
-    "versi": "0.33.0-beta",
-    "build": 33,
-    "link": "https://raw.githubusercontent.com/hymaulani181/Gema-login/beta-apk/VibraBeta-0.33.0-beta.apk",
+    "versi": "0.34.0-beta",
+    "build": 34,
+    "link": "https://github.com/hymaulani181/Gema-login/releases/download/VibraBeta-0.34.0-beta/VibraBeta-0.34.0-beta.apk",
     "catatan": [
-      "Pulau Vibra: pil mengambang dengan sampul, efek musik, dan lirik di atas aplikasi lain",
-      "Ketuk pulau untuk kontrol, tekan lama buka Vibra, geser ke atas untuk sembunyikan"
+      "Jumlah unduhan Vibra tampil di halaman Tentang",
+      "Persiapan Vibra 4.0: data versi lama dipindah otomatis"
     ]
   }
 }
