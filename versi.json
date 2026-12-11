@@ -8,5 +8,14 @@
     "Catatan hak cipta sebelum membuat video lirik",
     "Menu bagikan tampil di atas pembuat video & rekap",
     "Tidak ada lagi kedipan saat membuka pemutar"
-  ]
+  ],
+  "beta": {
+    "versi": "0.27.0-beta",
+    "build": 27,
+    "link": "https://raw.githubusercontent.com/hymaulani181/Gema-login/beta-apk/VibraBeta-0.27.0-beta.apk",
+    "catatan": [
+      "Video lirik: 16 template, efek, kamera, ketuk per kata",
+      "Cek update Vibra Beta sekarang otomatis"
+    ]
+  }
 }
