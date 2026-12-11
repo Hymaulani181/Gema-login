@@ -10,12 +10,14 @@
     "Tidak ada lagi kedipan saat membuka pemutar"
   ],
   "beta": {
-    "versi": "0.27.0-beta",
-    "build": 27,
-    "link": "https://raw.githubusercontent.com/hymaulani181/Gema-login/beta-apk/VibraBeta-0.27.0-beta.apk",
+    "versi": "0.28.0-beta",
+    "build": 28,
+    "link": "https://raw.githubusercontent.com/hymaulani181/Gema-login/beta-apk/VibraBeta-0.28.0-beta.apk",
     "catatan": [
-      "Video lirik: 16 template, efek, kamera, ketuk per kata",
-      "Cek update Vibra Beta sekarang otomatis"
+      "Video lirik: tampilan menu sama seperti versi HTML",
+      "Cahaya video halus, tidak lagi tiba-tiba terang",
+      "Kualitas video lebih tajam (H.264 High) dan warna lebih tepat",
+      "Huruf video sama dengan versi HTML"
     ]
   }
 }
