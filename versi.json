@@ -7,13 +7,13 @@
     "Alarm musik dari versi lama ikut dipindah"
   ],
   "beta": {
-    "versi": "0.36.0-beta",
-    "build": 36,
-    "link": "https://github.com/hymaulani181/Gema-login/releases/download/VibraBeta-0.36.0-beta/VibraBeta-0.36.0-beta.apk",
+    "versi": "0.37.0-beta",
+    "build": 37,
+    "link": "https://github.com/hymaulani181/Gema-login/releases/download/VibraBeta-0.37.0-beta/VibraBeta-0.37.0-beta.apk",
     "catatan": [
-      "Video Kenangan akhir tahun: foto sendiri berganti mengikuti beat lagu",
-      "4 template: Kilau Emas, Polaroid, Sinema, Kembang Api",
-      "Buka dari kartu Rekap di Beranda atau tombol Video kenangan di Rekap"
+      "Video Kenangan: pergantian foto lebih mulus, lama transisi mengikuti tempo lagu",
+      "11 transisi: Pudar, Kilat, Zoom, Geser, Putar, Tirai, Lingkaran, Jendela, Glitch, Kabur, Acak",
+      "Warna foto, 9 efek tambahan (salju, konfeti, bokeh, dll), atur hentakan beat"
     ]
   }
 }
