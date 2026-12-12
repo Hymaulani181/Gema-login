@@ -1,13 +1,13 @@
 {
-  "versi": "3.0.5",
-  "build": 48,
-  "link": "https://drive.google.com/file/d/1BkMHLK_6sQrxNHHptYatJb4iiFshTYhO/view?usp=drivesdk",
+  "versi": "4.0.0",
+  "build": 100,
+  "link": "https://github.com/hymaulani181/Gema-login/releases/download/Vibra-4.0.0/Vibra-4.0.0.apk",
   "catatan": [
-    "Gema kini bernama Vibra",
-    "Halaman baru: Tentang, privasi & hak cipta",
-    "Catatan hak cipta sebelum membuat video lirik",
-    "Menu bagikan tampil di atas pembuat video & rekap",
-    "Tidak ada lagi kedipan saat membuka pemutar"
+    "Vibra 4.0 ditulis ulang dengan Kotlin: lebih cepat dan hemat baterai",
+    "Data dari versi lama dipindah otomatis",
+    "Video lirik 16 template, Poster lagu, Kartu lirik",
+    "Pulau Vibra, widget, dan Gaya aplikasi",
+    "Lagu viral, Spotify & YouTube Music di Beranda"
   ],
   "beta": {
     "versi": "0.34.0-beta",
