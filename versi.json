@@ -1,13 +1,10 @@
 {
-  "versi": "4.0.0",
-  "build": 100,
-  "link": "https://github.com/hymaulani181/Gema-login/releases/download/Vibra-4.0.0/Vibra-4.0.0.apk",
+  "versi": "4.0.1",
+  "build": 101,
+  "link": "https://github.com/hymaulani181/Gema-login/releases/download/Vibra-4.0.1/Vibra-4.0.1.apk",
   "catatan": [
-    "Vibra 4.0 ditulis ulang dengan Kotlin: lebih cepat dan hemat baterai",
-    "Data dari versi lama dipindah otomatis",
-    "Video lirik 16 template, Poster lagu, Kartu lirik",
-    "Pulau Vibra, widget, dan Gaya aplikasi",
-    "Lagu viral, Spotify & YouTube Music di Beranda"
+    "QR playlist yang dipindai kamera HP langsung membuka Vibra",
+    "Alarm musik dari versi lama ikut dipindah"
   ],
   "beta": {
     "versi": "0.35.0-beta",
