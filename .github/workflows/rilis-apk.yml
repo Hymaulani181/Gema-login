@@ -1,0 +1,17 @@
+name: Rilis APK Vibra
+on:
+  push:
+    branches: [beta-apk]
+permissions:
+  contents: write
+jobs:
+  rilis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          apk=$(ls *.apk | head -1); tag="${apk%.apk}"
+          pre=""; case "$tag" in *[Bb]eta*) pre="--prerelease";; esac
+          gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 ||                       gh release create "$tag" "$apk" -R "$GITHUB_REPOSITORY" --target main $pre --title "$tag" --notes "Rilis otomatis dari Vibra-Kotlin"
