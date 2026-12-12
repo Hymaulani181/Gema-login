@@ -7,13 +7,12 @@
     "Alarm musik dari versi lama ikut dipindah"
   ],
   "beta": {
-    "versi": "0.37.0-beta",
-    "build": 37,
-    "link": "https://github.com/hymaulani181/Gema-login/releases/download/VibraBeta-0.37.0-beta/VibraBeta-0.37.0-beta.apk",
+    "versi": "0.38.0-beta",
+    "build": 38,
+    "link": "https://github.com/hymaulani181/Gema-login/releases/download/VibraBeta-0.38.0-beta/VibraBeta-0.38.0-beta.apk",
     "catatan": [
-      "Video Kenangan: pergantian foto lebih mulus, lama transisi mengikuti tempo lagu",
-      "11 transisi: Pudar, Kilat, Zoom, Geser, Putar, Tirai, Lingkaran, Jendela, Glitch, Kabur, Acak",
-      "Warna foto, 9 efek tambahan (salju, konfeti, bokeh, dll), atur hentakan beat"
+      "Aplikasi lebih ringan dan lancar (kode dioptimalkan R8, ukuran APK lebih kecil)",
+      "Video Kenangan: pratinjau jauh lebih ringan"
     ]
   }
 }
