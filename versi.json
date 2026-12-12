@@ -10,12 +10,12 @@
     "Lagu viral, Spotify & YouTube Music di Beranda"
   ],
   "beta": {
-    "versi": "0.34.0-beta",
-    "build": 34,
-    "link": "https://github.com/hymaulani181/Gema-login/releases/download/VibraBeta-0.34.0-beta/VibraBeta-0.34.0-beta.apk",
+    "versi": "0.35.0-beta",
+    "build": 35,
+    "link": "https://github.com/hymaulani181/Gema-login/releases/download/VibraBeta-0.35.0-beta/VibraBeta-0.35.0-beta.apk",
     "catatan": [
-      "Jumlah unduhan Vibra tampil di halaman Tentang",
-      "Persiapan Vibra 4.0: data versi lama dipindah otomatis"
+      "QR playlist yang dipindai kamera HP langsung membuka Vibra",
+      "Alarm musik dari versi lama ikut dipindah"
     ]
   }
 }
