@@ -7,12 +7,13 @@
     "Alarm musik dari versi lama ikut dipindah"
   ],
   "beta": {
-    "versi": "0.35.0-beta",
-    "build": 35,
-    "link": "https://github.com/hymaulani181/Gema-login/releases/download/VibraBeta-0.35.0-beta/VibraBeta-0.35.0-beta.apk",
+    "versi": "0.36.0-beta",
+    "build": 36,
+    "link": "https://github.com/hymaulani181/Gema-login/releases/download/VibraBeta-0.36.0-beta/VibraBeta-0.36.0-beta.apk",
     "catatan": [
-      "QR playlist yang dipindai kamera HP langsung membuka Vibra",
-      "Alarm musik dari versi lama ikut dipindah"
+      "Video Kenangan akhir tahun: foto sendiri berganti mengikuti beat lagu",
+      "4 template: Kilau Emas, Polaroid, Sinema, Kembang Api",
+      "Buka dari kartu Rekap di Beranda atau tombol Video kenangan di Rekap"
     ]
   }
 }
