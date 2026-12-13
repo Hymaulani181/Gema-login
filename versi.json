@@ -1,10 +1,11 @@
 {
-  "versi": "4.0.1",
-  "build": 101,
-  "link": "https://github.com/hymaulani181/Gema-login/releases/download/Vibra-4.0.1/Vibra-4.0.1.apk",
+  "versi": "4.0.2",
+  "build": 102,
+  "link": "https://github.com/hymaulani181/Gema-login/releases/download/Vibra-4.0.2/Vibra-4.0.2.apk",
   "catatan": [
-    "QR playlist yang dipindai kamera HP langsung membuka Vibra",
-    "Alarm musik dari versi lama ikut dipindah"
+    "Video Kenangan akhir tahun: foto sendiri berganti mengikuti beat lagu",
+    "11 transisi halus, filter warna & 9 efek",
+    "Aplikasi lebih ringan dan cepat"
   ],
   "beta": {
     "versi": "0.38.0-beta",
